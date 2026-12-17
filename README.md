@@ -8,7 +8,7 @@ My interests include mathematical proof, formal verification, efficient algorith
 
 | Project | Description |
 | :--- | :--- |
-| [**uncopy**](https://github.com/uberfap/uncopy) | Media deduplication and shared-content discovery in Rust. |
+| [**uncopy**](https://github.com/uberfap/uncopy) · [Website](https://uberfap.github.io/uncopy/) | Media deduplication and shared-content discovery in Rust. |
 | [**Compounds**](https://github.com/uberfap/compounds) | A daily chemistry-based classification puzzle. |
 | [**RC Crate**](https://github.com/uberfap/rc-crate) | A chemistry-themed collectible card game. |
 
@@ -16,7 +16,7 @@ My interests include mathematical proof, formal verification, efficient algorith
 
 My research interests span finite fields, cryptography, number theory, and complex analysis, with an emphasis on rigorous mathematical arguments and reproducible computational verification.
 
-[Manuscripts and formalizations](https://uberfap.github.io/)
+[Personal website](https://uberfap.github.io/) · [Manuscripts and formalizations](https://uberfap.github.io/research/)
 
 ## Open-source contributions
 
