@@ -16,7 +16,7 @@ My interests include mathematical proof, formal verification, efficient algorith
 
 My research interests span finite fields, cryptography, number theory, and complex analysis, with an emphasis on rigorous mathematical arguments and reproducible computational verification.
 
-[Manuscripts and formalizations](https://uberfap.github.io/apn-rigidity-public/)
+[Manuscripts and formalizations](https://uberfap.github.io/)
 
 ## Open-source contributions
 
