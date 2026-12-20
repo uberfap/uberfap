@@ -9,6 +9,7 @@ My interests include mathematical proof, formal verification, efficient algorith
 | Project | Description |
 | :--- | :--- |
 | [**uncopy**](https://github.com/uberfap/uncopy) · [Website](https://uberfap.github.io/uncopy/) | Media deduplication and shared-content discovery in Rust. |
+| [**adelica**](https://github.com/uberfap/adelica) · [Website](https://uberfap.github.io/adelica/) | Arithmetic tensor geometry in Rust, with exact cut ranks and planar sharing costs. |
 | [**Compounds**](https://github.com/uberfap/compounds) | A daily chemistry-based classification puzzle. |
 | [**RC Crate**](https://github.com/uberfap/rc-crate) | A chemistry-themed collectible card game. |
 
