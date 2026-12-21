@@ -1,6 +1,6 @@
 # uberfap
 
-Mathematics, software engineering, and scientific computing.
+Mathematics, software engineering, and scientific computing
 
 My interests include mathematical proof, formal verification, efficient algorithms, and software for scientific applications.
 
